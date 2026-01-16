@@ -1,0 +1,17 @@
+{
+  "lap": 1,
+  "lap_time_s": 80.47251200675964,
+  "avg_speed_mps": 4.975262516029833,
+  "avg_speed_measured_mps": 5.002622887983012,
+  "max_speed_mps": 5.999999999999991,
+  "min_speed_mps": 0.0,
+  "rms_lateral_error_m": 0.5560642367746497,
+  "max_lateral_error_m": 0.9487237700857916,
+  "rms_steering_rate_radps": 2.1069581513271505,
+  "lookahead_variance": NaN,
+  "offtrack_ratio": 0.0,
+  "lap_distance_m": 402.60420111548245,
+  "lap_offtrack_distance_m": 0.0,
+  "estop_count_total": 0,
+  "timestamp": 1768525262.8715494
+}

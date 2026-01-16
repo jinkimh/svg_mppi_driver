@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>svg_mppi_driver</name>
+  <version>0.0.0</version>
+  <description>SVG MPPI driver for F1TENTH Gym ROS2 - integrates MPPI controller with f1tenth_gym_ros</description>
+  <maintainer email="jin@todo.todo">jin</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>nav_msgs</depend>
+  <depend>ackermann_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  
+  <!-- MPPI 관련 패키지 의존성 (이제 같은 워크스페이스 내부) -->
+  <!-- 의존성은 빌드 순서를 보장하기 위해 유지하지만, 실제로는 install 아래에 있습니다 -->
+  <build_depend>mppi_controller</build_depend>
+  <build_depend>local_costmap_generator</build_depend>
+  <build_depend>reference_waypoint_loader</build_depend>
+  <build_depend>reference_sdf_generator</build_depend>
+  <build_depend>mppi_metrics_msgs</build_depend>
+  <build_depend>waypoint_msgs</build_depend>
+  
+  <exec_depend>mppi_controller</exec_depend>
+  <exec_depend>local_costmap_generator</exec_depend>
+  <exec_depend>reference_waypoint_loader</exec_depend>
+  <exec_depend>reference_sdf_generator</exec_depend>
+  <exec_depend>mppi_metrics_msgs</exec_depend>
+  <exec_depend>waypoint_msgs</exec_depend>
+  
+  <!-- Nav2 의존성 -->
+  <depend>nav2_map_server</depend>
+  <depend>nav2_lifecycle_manager</depend>
+  <depend>robot_state_publisher</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,89 @@
+/**:
+  ros__parameters:
+    control_cmd_topic: drive
+    in_reference_sdf_topic: reference_sdf
+    in_odom_topic: odom
+    is_activate_ad_topic: is_active_ad
+    robot_frame_id: ego_racecar/base_link
+    map_frame_id: map
+    costmap_id: f1_costmap_2d/f1_costmap/costmap
+    local_costmap_id: local_costmap
+    backward_point_topic: backward_point
+    control_sampling_time: 0.025
+    use_local_costmap: true
+    is_visualize_mppi: true
+    constant_speed_mode: false
+    reference_speed: 1.5
+    collision_rate_threshold: 1.1
+    speed_deque_size: 10
+    stuck_speed_threshold: 0.3
+    steer_1st_delay: 0.1
+    mpc_mode: svg_mppi
+    forward_mppi:
+      sample_batch_num: 10000
+      lambda: 3.0
+      alpha: 0.1
+      non_biased_sampling_rate: 0.1
+      steer_cov: 0.1
+      num_itr_for_grad_estimation: 0
+      step_size_for_grad_estimation: 0.001
+      sample_num_for_grad_estimation: 5
+      steer_cov_for_grad_estimation: 0.001
+    reverse_mppi:
+      sample_batch_num: 200
+      negative_ratio: 1.0
+      is_sample_rejection: true
+      sample_inflation_ratio: 2.0
+      iteration_num: 50
+      step_size: 0.05
+      warm_start_ratio: 0.5
+      lambda: 3.0
+      alpha: 0.1
+      non_biased_sampling_rate: 0.1
+      steer_cov: 0.1
+    stein_variational_mpc:
+      sample_batch_num: 500
+      lambda: 3.0
+      alpha: 0.1
+      non_biased_sampling_rate: 0.1
+      steer_cov: 0.1
+      num_svgd_iteration: 3
+      sample_num_for_grad_estimation: 10
+      steer_cov_for_grad_estimation: 0.01
+      svgd_step_size: 0.5
+      is_max_posterior_estimation: false
+    svg_mppi:
+      sample_batch_num: 8000
+      lambda: 3.0
+      non_biased_sampling_rate: 0.1
+      alpha: 0.1
+      steer_cov: 0.01
+      guide_sample_num: 1
+      grad_lambda: 3.0
+      sample_num_for_grad_estimation: 100
+      steer_cov_for_grad_estimation: 0.01
+      svgd_step_size: 0.005
+      num_svgd_iteration: 10
+      is_use_nominal_solution: true
+      is_covariance_adaptation: true
+      gaussian_fitting_lambda: 0.1
+      min_steer_cov: 0.001
+      max_steer_cov: 0.1
+    common/thread_num: 12
+    common/prediction_step_size: 15
+    common/prediction_interval: 0.05
+    common/steer_delay: 0.025
+    common/max_steer_angle: 0.45
+    common/min_steer_angle: -0.45
+    common/max_steer_rate: 3.2  # [rad/s] 최대 조향각 변화율 (F1TENTH 기본값)
+    common/speed_prediction_mode: reference
+    common/max_accel: 5.0
+    common/min_accel: -3.0
+    common/lr: 0.135
+    common/lf: 0.189
+    common/v_max: 10.0  # 속도 확장: 10.0 m/s 테스트
+    common/collision_weight: 1.0  # proj-svg_mppi 성공 파라미터 적용
+    common/q_dist: 1.0  # proj-svg_mppi 성공 파라미터 적용
+    common/q_angle: 0.01
+    common/q_terminal_dist: 1.0  # proj-svg_mppi 성공 파라미터 적용
+    common/q_terminal_angle: 0.01

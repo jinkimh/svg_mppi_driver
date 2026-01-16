@@ -1,0 +1,16 @@
+{
+  "error": "REVERSE_DRIVING",
+  "error_code": 2001,
+  "timestamp": 1768545385.435398,
+  "total_laps": 0,
+  "final_position": [
+    -6.706967565120596,
+    4.48201806534401
+  ],
+  "laps": [],
+  "position": [
+    -6.73552059410184,
+    4.471174045942113
+  ],
+  "yaw_rad": 0.0
+}

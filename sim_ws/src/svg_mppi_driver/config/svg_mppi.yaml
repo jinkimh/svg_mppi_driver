@@ -1,0 +1,14 @@
+svg_mppi_driver:
+  ros__parameters:
+    # 이 파일은 MPPI 컨트롤러가 직접 사용하는 것이 아니라
+    # 참고용으로만 사용됩니다.
+    # 실제 MPPI 파라미터는 mppi_controller/config/mppi_controller.yaml에 있습니다.
+    
+    # Reference waypoint CSV 파일 (launch 파일에서 설정됨)
+    reference_waypoint_csv: 'Budapest_raceline_vehicleaware.csv'
+    
+    # 토픽 설정
+    odom_topic: '/ego_racecar/odom'
+    drive_topic: '/drive'
+    
+    # 참고: MPPI 컨트롤러는 별도 패키지(mppi_controller)에서 실행됩니다.

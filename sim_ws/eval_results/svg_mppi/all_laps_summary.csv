@@ -1,0 +1,2 @@
+avg_speed_measured_mps,avg_speed_mps,estop_count_total,lap,lap_distance_m,lap_offtrack_distance_m,lap_time_s,lookahead_variance,max_lateral_error_m,max_speed_mps,min_speed_mps,offtrack_ratio,rms_lateral_error_m,rms_steering_rate_radps,timestamp
+5.002622887983012,4.975262516029833,0,1,402.60420111548245,0.0,80.47251200675964,nan,0.9487237700857916,5.999999999999991,0.0,0.0,0.5560642367746497,2.1069581513271505,1768525262.8715494

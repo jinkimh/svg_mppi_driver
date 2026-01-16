@@ -1,0 +1,18 @@
+{
+  "error": "OFFTRACK_IMMEDIATE",
+  "error_code": 3001,
+  "timestamp": 1768520310.4125485,
+  "total_laps": 0,
+  "final_position": [
+    -3.3490248152492033,
+    5.522258355836184
+  ],
+  "laps": [],
+  "position": [
+    -3.321353405642846,
+    5.54541873417106
+  ],
+  "lateral_error_m": -2.209078417143281,
+  "track_half_width_m": 2.0,
+  "offtrack_margin_m": 0.2
+}
