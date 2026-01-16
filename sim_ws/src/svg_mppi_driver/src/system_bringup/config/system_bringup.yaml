@@ -1,0 +1,16 @@
+/**:
+  ros__parameters:
+    # System bringup configuration
+    simulation:
+      use_rviz: true
+      num_static_obstacles: 5
+      map_file: "maps/map.yaml"
+    
+    # Timing configuration (in seconds)
+    timing:
+      local_costmap_delay: 5.0
+      reference_waypoint_delay: 7.0
+      reference_sdf_delay: 9.0
+      mppi_controller_delay: 12.0
+      map_server_configure_delay: 2.0
+      map_server_activate_delay: 3.5

@@ -1,4 +1,0 @@
-Test Name: speed_9.0_test
-Timestamp: 20260116_065017
-Parameter File: /home/jin/ros2_prj/sim_ws/src/svg_mppi_driver/install/mppi_controller/config/mppi_controller.yaml
-Description: v_max=9.0 m/s, max_laps=3

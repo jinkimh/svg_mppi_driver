@@ -1,4 +1,4 @@
- #!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
 """
@@ -167,9 +167,9 @@ def generate_launch_description():
             'reference_waypoint_x_column_label': 'x_m',
             'reference_waypoint_y_column_label': 'y_m',
             'reference_waypoint_v_column_label': 'v_mps',
-            'reference_velocity_scale': 1.0,  # 속도 2배 증가 (0.5 → 1.0, 100% 스케일)
-            'scaled_velocity_min': 2.0,  # 최소 속도 2배 증가 (1.0 → 2.0 m/s)
-            'scaled_velocity_max': 6.0,  # 최대 속도 2배 증가 (3.0 → 6.0 m/s, reference_waypoint_loader에서 사용)
+            'reference_velocity_scale': 1.0,  # 속도 스케일
+            'scaled_velocity_min': 2.0,  # 최소 속도 (m/s)
+            'scaled_velocity_max': 6.0,  # 최대 속도 (m/s)
         }]
     )
     

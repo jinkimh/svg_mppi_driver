@@ -1,4 +1,0 @@
-Test Name: init_improved_v5.0
-Timestamp: 20260116_061142
-Parameter File: /home/jin/ros2_prj/sim_ws/src/svg_mppi_driver/install/mppi_controller/config/mppi_controller.yaml
-Description: Initialization improvements: 5s startup, position validation, yaw protection

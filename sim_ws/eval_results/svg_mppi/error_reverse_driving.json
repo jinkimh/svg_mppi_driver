@@ -1,16 +1,34 @@
 {
   "error": "REVERSE_DRIVING",
   "error_code": 2001,
-  "timestamp": 1768545385.435398,
-  "total_laps": 0,
+  "timestamp": 1768567123.23173,
+  "total_laps": 1,
   "final_position": [
-    -6.706967565120596,
-    4.48201806534401
+    13.430135542268562,
+    79.22562188840352
   ],
-  "laps": [],
+  "laps": [
+    {
+      "lap": 1,
+      "lap_time_s": 93.14426732063293,
+      "avg_speed_mps": 4.298405946764082,
+      "avg_speed_measured_mps": 4.369912555255315,
+      "max_speed_mps": 4.999999999999991,
+      "min_speed_mps": 0.0,
+      "rms_lateral_error_m": 0.21099025498361834,
+      "max_lateral_error_m": 0.6124765288868633,
+      "rms_steering_rate_radps": 9.095488089926192,
+      "lookahead_variance": NaN,
+      "offtrack_ratio": 0.0,
+      "lap_distance_m": 406.87004004097355,
+      "lap_offtrack_distance_m": 0.0,
+      "estop_count_total": 0,
+      "timestamp": 1768567089.2877173
+    }
+  ],
   "position": [
-    -6.73552059410184,
-    4.471174045942113
+    13.380842234010787,
+    79.21724678936113
   ],
   "yaw_rad": 0.0
 }

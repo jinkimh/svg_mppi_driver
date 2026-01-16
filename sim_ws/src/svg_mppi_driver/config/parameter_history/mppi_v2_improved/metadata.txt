@@ -1,4 +1,0 @@
-Test Name: mppi_v2_improved
-Timestamp: 20260116_082240
-Parameter File: /home/jin/ros2_prj/sim_ws/src/svg_mppi_driver/install/mppi_controller/config/mppi_controller.yaml
-Description: v_max=5.0 m/s, max_laps=3
